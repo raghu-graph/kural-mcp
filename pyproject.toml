@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kural-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Fast, offline-first stdio MCP server for Thirukkural with theme tags and Tamil/English commentaries."
 readme = "README.md"
 requires-python = ">=3.10"

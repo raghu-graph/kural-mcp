@@ -3,7 +3,7 @@ from importlib import resources
 from pydantic import BaseModel, Field
 from mcp.server.mcpserver import MCPServer
 
-mcp = MCPServer("Thirukkural")
+mcp = MCPServer("Thirukkural", version="0.1.1", description="A Thirukkural MCP with search and retrieval tools.")
 
 
 # 1. Pydantic Output Schemas

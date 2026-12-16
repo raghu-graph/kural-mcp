@@ -1,18 +1,19 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.raghu-graph/kural-mcp",
-  "description": "An MCP server that provides [describe what your server does]",
+  "title": "Thirukkural MCP Server",
+  "description": "Fast, offline-first stdio MCP server for Thirukkural with theme tags and commentaries.",
   "repository": {
     "url": "https://github.com/raghu-graph/kural-mcp",
     "source": "github",
     "id": "1499279649"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "kural-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
