@@ -72,7 +72,7 @@ If you use a skill-enabled agent harness (such as Claude Code, Codex CLI, or Lan
 
 ```bash
 mkdir -p ~/.claude/skills/thirukkural
-curl -fsSL https://raw.githubusercontent.com/raghu-graph/kural-mcp/main/skills/thirukkural/SKILL.md) -o ~/.claude/skills/thirukkural/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/raghu-graph/kural-mcp/main/skills/thirukkural/SKILL.md -o ~/.claude/skills/thirukkural/SKILL.md
 ```
 
 ---
